@@ -19,4 +19,4 @@ Erlebbar via Jitsi  und via Discord.
 
 Benachrichtigungen: 
 - via Discord
-- via Atom-Feed auf diese Seite: Feed Url: https://github.com/liquidnight2/cheat-sheet/wiki.atom
+- via Atom-Feed auf diese Seite: https://github.com/liquidnight2/cheat-sheet/wiki.atom
