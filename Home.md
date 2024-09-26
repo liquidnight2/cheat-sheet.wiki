@@ -1,4 +1,13 @@
-# Vorträge Winter 2024-2025
+# Jetzt
+
+* Vorstellung Psychopathische Persönlichkeitsstörung
+
+:arrow_forward: Sonntag 20h30
+
+✳️   https:// meet.jit.si/moderated/5af1e7ed0fa50d852705b9bbd3f357487b4c06b479831b541aa3c3ddfe9e492c
+
+
+## Vorträge Winter 2024-2025
 
 * Vorstellung Psychopathische Persönlichkeitsstörung
 
@@ -21,7 +30,7 @@
 - Mensch-Maschine-Vergleich Teil 3
 
 
-
+# Wo?
 Erlebbar via Jitsi  und via Discord. Benachrichtigungen kann man sich hier holen:
 - via Discord https://discord.gg/DEC5uJ5w3t
 - via Atom-Feed auf diese Seite: https://github.com/liquidnight2/cheat-sheet/wiki.atom
