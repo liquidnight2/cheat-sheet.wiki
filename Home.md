@@ -12,7 +12,7 @@ Vorstellung Psychopathische Persönlichkeitsstörung
 * Natural Spiritual Law, Teil 2
 * Natural Spiritual Law, Teil 3
 * Satanismus als Ideologie
-* Verfahren der Rechtsunsicherheit Teil 1 / 3
+* Verfahren der Rechtsunsicherheit Teil 1/3
 * Verfahren der Rechtsunsicherheit Teil 2
 * Verfahren der Rechtsunsicherheit Teil 3
 * Verantwortungsverschleierungsrhetorik + Solipsismus
