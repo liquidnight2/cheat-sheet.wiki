@@ -20,8 +20,8 @@
 - Mensch-Maschine-Vergleich Teil 2
 - Mensch-Maschine-Vergleich Teil 3
 
-Erlebbar via Jitsi  und via Discord.
 
-Benachrichtigungen: 
-- via Discord
+
+Erlebbar via Jitsi  und via Discord. Benachrichtigungen kann man sich hier holen:
+- via Discord https://discord.gg/DEC5uJ5w3t
 - via Atom-Feed auf diese Seite: https://github.com/liquidnight2/cheat-sheet/wiki.atom
