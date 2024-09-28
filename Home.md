@@ -22,6 +22,8 @@
 
 
 # Wo?
-Erlebbar via Jitsi  und via Discord. Benachrichtigungen kann man sich hier holen:
-- via Discord https://discord.gg/DEC5uJ5w3t
-- via Atom-Feed auf diese Seite: https://github.com/liquidnight2/cheat-sheet/wiki.atom
+Erlebbar via Jitsi  und via Discord ( https://discord.gg/DEC5uJ5w3t ) . 
+Benachrichtigungen kann man sich hier holen:
+- via Discord, wenn man angemeldet auf dem Server ist.
+- via Atom-Feed auf diese Seite: https://github.com/liquidnight2/cheat-sheet/wiki.atom 
+  Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
