@@ -22,7 +22,7 @@
 
 
 # Wo?
-Erlebbar via Jitsi  und via Discord ( https://discord.gg/DEC5uJ5w3t ).  
+Erlebbar via Jitsi (Konferenz-Webseite im Webbrowseer)  und via Discord ( https://discord.gg/DEC5uJ5w3t ).  
 Benachrichtigungen kann man sich hier holen:
 - via Discord, wenn man angemeldet auf dem Server ist.
 - via Atom-Feed auf diese Seite: https://github.com/liquidnight2/cheat-sheet/wiki.atom 
