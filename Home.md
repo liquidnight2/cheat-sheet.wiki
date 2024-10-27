@@ -1,4 +1,6 @@
-##  Sonntag  dritter November 20h30  
+# Vortragsreihe zum Thema Weg in die Freiheit
+
+###  Sonntag  dritter November 20h30  
 
 **1: Vorstellung Psychopathische Persönlichkeitsstörung**  
 
@@ -6,6 +8,7 @@
    https:// meet.jit.si/moderated/5af1e7ed0fa50d852705b9bbd3f357487b4c06b479831b541aa3c3ddfe9e492c  ✳️  
 
 ![](https://media1.tenor.com/m/L-q99rw2wncAAAAC/bedtime-mouse.gif)
+
 
 ## Vorträge Winter 2024-2025  
 1. Vorstellung Psychopathische Persönlichkeitsstörung  
