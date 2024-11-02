@@ -17,14 +17,14 @@
 4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  
 5. Natural Spiritual Law, Teil 2  
 6. Natural Spiritual Law, Teil 3  
-* Satanismus als Ideologie
-* Verfahren der Rechtsunsicherheit Teil 1 / 3
-* Verfahren der Rechtsunsicherheit Teil 2
-* Verfahren der Rechtsunsicherheit Teil 3
-* Verantwortungsverschleierungsrhetorik + Solipsismus
-* Mensch-Maschine-Vergleich Teil 1 / 3
-* Mensch-Maschine-Vergleich Teil 2
-* Mensch-Maschine-Vergleich Teil 3
+7. Satanismus als Ideologie
+8. Verfahren der Rechtsunsicherheit Teil 1 / 3
+9. Verfahren der Rechtsunsicherheit Teil 2
+10. Verfahren der Rechtsunsicherheit Teil 3
+11. Verantwortungsverschleierungsrhetorik + Solipsismus
+12. Mensch-Maschine-Vergleich Teil 1 / 3
+13. Mensch-Maschine-Vergleich Teil 2
+14. Mensch-Maschine-Vergleich Teil 3
 
 
 # Wo?
