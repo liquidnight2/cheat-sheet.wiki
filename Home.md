@@ -1,19 +1,17 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  dritter November 20h30  
+###  Sonntag  10. November 20h30  
 
-**:arrow_forward:  1: Vorstellung Psychopathische Persönlichkeitsstörung**  
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1288964328841809960/WFO-Einladung01.jpg?ex=67288953&is=672737d3&hm=8c0be21d1c5ce04ff4e48703583e80623848f396459fb5fab026aef0a99c324e&)  
+**:arrow_forward:  2: Vorstellung Narzisstische Persönlichkeitsstörung**  
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1302732840588414976/WFO-Einladung02.jpg?ex=67293000&is=6727de80&hm=3d1ea6240870cd1825f48d0b9105f664dd58e09fb4610505819349ee2cf7aa7d&)  
 
 
  ✳️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
-![](https://media1.tenor.com/m/L-q99rw2wncAAAAC/bedtime-mouse.gif)
-
 
 ## Vorträge Winter 2024-2025  
-1. Vorstellung Psychopathische Persönlichkeitsstörung  
+1. Vorstellung Psychopathische Persönlichkeitsstörung  ✅
 2. Vorstellung  Narzisstische Persönlichkeitsstörung  
 3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  
 4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  
