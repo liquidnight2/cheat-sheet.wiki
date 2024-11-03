@@ -3,6 +3,7 @@
 ###  Sonntag  dritter November 20h30  
 
 **:arrow_forward:  1: Vorstellung Psychopathische Persönlichkeitsstörung**  
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1288964328841809960/WFO-Einladung01.jpg?ex=67288953&is=672737d3&hm=8c0be21d1c5ce04ff4e48703583e80623848f396459fb5fab026aef0a99c324e&)  
 
 
  ✳️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
