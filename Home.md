@@ -4,7 +4,7 @@
 
 **:arrow_forward:  2: Vorstellung Narzisstische Persönlichkeitsstörung**  
 
- ✳️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 
