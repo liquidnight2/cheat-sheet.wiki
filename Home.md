@@ -1,8 +1,8 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  10. November 20h30  
+###  Sonntag  17. November 20h30  
 
-**:arrow_forward:  3: New-Age-Täuschungen + Vorstellung der Sieben freien Künste **  
+** :arrow_forward:  3. New-Age-Täuschungen + Vorstellung der Sieben freien Künste **  
 
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
