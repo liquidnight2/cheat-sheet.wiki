@@ -4,10 +4,8 @@
 
 **:arrow_forward:  2: Vorstellung Narzisstische Persönlichkeitsstörung**  
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1302732840588414976/WFO-Einladung02.jpg?ex=67293000&is=6727de80&hm=3d1ea6240870cd1825f48d0b9105f664dd58e09fb4610505819349ee2cf7aa7d&)  
 
 
 ## Vorträge Winter 2024-2025  
@@ -35,5 +33,7 @@ Benachrichtigungen kann man sich hier holen:
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
 
 
+
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1302732840588414976/WFO-Einladung02.jpg?ex=67293000&is=6727de80&hm=3d1ea6240870cd1825f48d0b9105f664dd58e09fb4610505819349ee2cf7aa7d&)  
 
 
