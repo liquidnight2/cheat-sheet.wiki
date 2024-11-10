@@ -10,7 +10,7 @@
 
 ## Vorträge Winter 2024-2025  
 1. Vorstellung Psychopathische Persönlichkeitsstörung  ✅
-2. Vorstellung  Narzisstische Persönlichkeitsstörung  
+2. Vorstellung  Narzisstische Persönlichkeitsstörung   ✅
 3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  
 4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  
 5. Natural Spiritual Law, Teil 2  
