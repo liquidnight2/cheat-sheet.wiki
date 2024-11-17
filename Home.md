@@ -4,7 +4,7 @@
 
 **:arrow_forward:  3. New-Age-Täuschungen + Vorstellung der Sieben freien Künste**  
 
-☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 
