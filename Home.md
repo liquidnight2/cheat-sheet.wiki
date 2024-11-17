@@ -7,6 +7,8 @@
 ☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1305275579247104021/WFO-Einladung03.jpg?ex=673b01dc&is=6739b05c&hm=06dc656c22466dba5e52150eb98e90b726bf8fc9af84fb1f81bf935d73476c30&)  
+
 
 ## Vorträge Winter 2024-2025  
 1. Vorstellung Psychopathische Persönlichkeitsstörung  ✅
@@ -33,7 +35,5 @@ Benachrichtigungen kann man sich hier holen:
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
 
 
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1302732840588414976/WFO-Einladung02.jpg?ex=67293000&is=6727de80&hm=3d1ea6240870cd1825f48d0b9105f664dd58e09fb4610505819349ee2cf7aa7d&)  
 
 
