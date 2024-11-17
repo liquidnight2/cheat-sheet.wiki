@@ -7,7 +7,6 @@
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1307814988987109538/WFO-Einladung04.jpg?ex=673bad1f&is=673a5b9f&hm=da181958e80d8830db036297d8aa703eeeaec1b56e4b53fd7a32eae96c6ac2f8&)  
 
 
 ## Vorträge Winter 2024-2025  
@@ -35,5 +34,6 @@ Benachrichtigungen kann man sich hier holen:
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
 
 
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1307814988987109538/WFO-Einladung04.jpg?ex=673bad1f&is=673a5b9f&hm=da181958e80d8830db036297d8aa703eeeaec1b56e4b53fd7a32eae96c6ac2f8&)  
 
 
