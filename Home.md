@@ -1,19 +1,19 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  17. November 20h30  
+###  Sonntag  24. November 20h30  
 
-**:arrow_forward:  3. New-Age-Täuschungen + Vorstellung der Sieben freien Künste**  
+**:arrow_forward:  4: Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1305275579247104021/WFO-Einladung03.jpg?ex=673b01dc&is=6739b05c&hm=06dc656c22466dba5e52150eb98e90b726bf8fc9af84fb1f81bf935d73476c30&)  
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1307814988987109538/WFO-Einladung04.jpg?ex=673bad1f&is=673a5b9f&hm=da181958e80d8830db036297d8aa703eeeaec1b56e4b53fd7a32eae96c6ac2f8&)  
 
 
 ## Vorträge Winter 2024-2025  
 1. Vorstellung Psychopathische Persönlichkeitsstörung  ✅
 2. Vorstellung  Narzisstische Persönlichkeitsstörung   ✅
-3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  
+3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  ✅ 
 4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  
 5. Natural Spiritual Law, Teil 2  
 6. Natural Spiritual Law, Teil 3  
