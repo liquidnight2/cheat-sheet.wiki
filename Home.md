@@ -4,10 +4,7 @@
 
 :arrow_forward:  4: Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
-
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1196162523234312263/naspla.jpg?ex=67441c69&is=6742cae9&hm=9bea3d1da9bfb289c595cb7407c65dc48ed66769b6d67773a4b147ab9495dccb&)  
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 ## Vorträge Winter 2024-2025  
@@ -25,6 +22,11 @@
 12. Mensch-Maschine-Vergleich Teil 1 / 3
 13. Mensch-Maschine-Vergleich Teil 2
 14. Mensch-Maschine-Vergleich Teil 3
+
+
+
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1196162523234312263/naspla.jpg?ex=67441c69&is=6742cae9&hm=9bea3d1da9bfb289c595cb7407c65dc48ed66769b6d67773a4b147ab9495dccb&)  
+
 
 
 # Wo?
