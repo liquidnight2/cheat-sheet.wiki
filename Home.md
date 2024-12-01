@@ -2,9 +2,9 @@
 
 ###  Sonntag  24. November 20h30  
 
-:arrow_forward:  4: Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  
+:arrow_forward:  4: Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 2 / 3  
 
-☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 ## Vorträge Winter 2024-2025  
