@@ -2,7 +2,7 @@
 
 ###  Sonntag  8. Dezember 20h30  
 
-:arrow_forward:  4: Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 2 / 3  
+:arrow_forward:   Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 2 / 3  
 
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
