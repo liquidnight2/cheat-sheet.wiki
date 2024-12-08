@@ -12,8 +12,8 @@
 1. Vorstellung Psychopathische Persönlichkeitsstörung  ✅
 2. Vorstellung  Narzisstische Persönlichkeitsstörung   ✅
 3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  ✅ 
-4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  ✅ 
-5. Natural Spiritual Law, Teil 2  
+4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  ✅
+5. Natural Spiritual Law, Teil 2 ✅  
 6. Natural Spiritual Law, Teil 3  
 7. Satanismus als Ideologie
 8. Verfahren der Rechtsunsicherheit Teil 1 / 3
