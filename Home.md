@@ -32,10 +32,19 @@
 
 
 # Wo?
-Erlebbar via Jitsi (Konferenz-Webseite im Browser)  und via Discord ( https://discord.gg/DEC5uJ5w3t ).  
+
+| | Browser | Discord |
+| --- | --- | --- |
+| Zugang | Ohne Anmeldung | Mit Anmeldung, per e-mail |
+| | siehe Link, oben | https://discord.gg/DEC5uJ5w3t |
+| Benachrichtigung |  per Feed https://github.com/liquidnight2/cheat-sheet/wiki.atom | Auf dem Discord-Server |
+
+Erlebbar via Jitsi (Konferenz-Webseite im Browser) 
+ und via Discord ( https://discord.gg/DEC5uJ5w3t ).  
 Benachrichtigungen kann man sich hier holen:
 - via Discord, wenn man angemeldet auf dem Server ist.
 - via Atom-Feed auf diese Seite: https://github.com/liquidnight2/cheat-sheet/wiki.atom 
+
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
 
 
