@@ -35,7 +35,7 @@
 
 | | Browser | Discord |
 | --- | --- | --- |
-| Zugang | Jitsi-Webseit, Ohne Anmeldung | Mit Anmeldung, man braucht eine e-mail-Addresse |
+| Zugang | Jitsi-Webseite, Ohne Anmeldung | Mit Anmeldung, man braucht eine e-mail-Addresse |
 | Url |  siehe Link, [oben](#vortragsreihe-zum-thema-weg-in-die-freiheit)  | https://discord.gg/DEC5uJ5w3t |
 | Benachrichtigung |  per Feed https://github.com/liquidnight2/cheat-sheet/wiki.atom | Ping auf dem Discord-Server |
 
