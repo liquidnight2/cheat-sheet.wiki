@@ -2,7 +2,7 @@
 
 ###  Sonntag  15. Dezember 20h30  
 
-:arrow_forward:   Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 3 / 3  
+:arrow_forward:   Natural Spiritual Law, Wissen über die Konsequenz von Aktion,  Teil 3 / 3  
 
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
