@@ -1,6 +1,6 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  8. Dezember 20h30  
+###  Sonntag  15. Dezember 20h30  
 
 :arrow_forward:   Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 3 / 3  
 
