@@ -4,7 +4,7 @@
 
 :arrow_forward:   Natural Spiritual Law, Wissen über die Konsequenz von Aktion,  Teil 3 / 3  
 
-☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 
