@@ -4,7 +4,7 @@
 
 :arrow_forward:   Satanismus als Ideologie
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 
