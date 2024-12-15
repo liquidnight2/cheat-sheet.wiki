@@ -1,8 +1,8 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  15. Dezember 20h30  
+###  Sonntag  ??. Dezember 20h30  
 
-:arrow_forward:   Natural Spiritual Law, Wissen über die Konsequenz von Aktion,  Teil 3 / 3  
+:arrow_forward:   Satanismus als Ideologie
 
 ☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
@@ -14,7 +14,7 @@
 3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  ✅ 
 4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  ✅
 5. Natural Spiritual Law, Teil 2 ✅  
-6. Natural Spiritual Law, Teil 3  
+6. Natural Spiritual Law, Teil 3 ✅  
 7. Satanismus als Ideologie
 8. Verfahren der Rechtsunsicherheit Teil 1 / 3
 9. Verfahren der Rechtsunsicherheit Teil 2
