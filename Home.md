@@ -1,10 +1,13 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  ??. Dezember 20h30  
+###  Sonntag  29. Dezember 20h30  
 
 :arrow_forward:   Satanismus als Ideologie
 
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
+
+
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1319263805749989468/WFO-Einladung05.jpg?ex=676553aa&is=6764022a&hm=8ccde1030552e97ea111aae7bdfd7dbb46e4541949552b3368bfe8b01f7a2923&)  
 
 
 
@@ -24,9 +27,6 @@
 13. Mensch-Maschine-Vergleich Teil 2
 14. Mensch-Maschine-Vergleich Teil 3
 
-
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1196162523234312263/naspla.jpg?ex=67441c69&is=6742cae9&hm=9bea3d1da9bfb289c595cb7407c65dc48ed66769b6d67773a4b147ab9495dccb&)  
 
 
 
