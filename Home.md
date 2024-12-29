@@ -1,8 +1,8 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  29. Dezember 20h30  
+###  Sonntag  5. Januar 20h30  
 
-:arrow_forward:   Satanismus als Ideologie
+:arrow_forward:   Verfahren der Rechtsunsicherheit Teil 1
 
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
