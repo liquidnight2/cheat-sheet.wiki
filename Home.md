@@ -4,10 +4,8 @@
 
 :arrow_forward:   Satanismus als Ideologie
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1319263805749989468/WFO-Einladung05.jpg?ex=676553aa&is=6764022a&hm=8ccde1030552e97ea111aae7bdfd7dbb46e4541949552b3368bfe8b01f7a2923&)  
 
 
 
@@ -18,7 +16,7 @@
 4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  ✅
 5. Natural Spiritual Law, Teil 2 ✅  
 6. Natural Spiritual Law, Teil 3 ✅  
-7. Satanismus als Ideologie
+7. Satanismus als Ideologie ✅  
 8. Verfahren der Rechtsunsicherheit Teil 1 / 3
 9. Verfahren der Rechtsunsicherheit Teil 2
 10. Verfahren der Rechtsunsicherheit Teil 3
@@ -44,4 +42,6 @@
 
 ![](https://cdn.discordapp.com/attachments/1192791689912393728/1307814988987109538/WFO-Einladung04.jpg?ex=6756b3df&is=6755625f&hm=4f020a3e4d99421fc2e221188e38b754e0dba347becc72d5d7b792323a4e696a&)  
 
+
+![](https:// cdn.discordapp.com/attachments/1192791689912393728/1319263805749989468/WFO-Einladung05.jpg?ex=676553aa&is=6764022a&hm=8ccde1030552e97ea111aae7bdfd7dbb46e4541949552b3368bfe8b01f7a2923&)  
 
