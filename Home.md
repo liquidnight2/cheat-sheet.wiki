@@ -4,8 +4,9 @@
 
 :arrow_forward:   Verfahren der Rechtsunsicherheit Teil 1
 
-☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
 
 
 
@@ -40,7 +41,6 @@
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
 
 
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1307814988987109538/WFO-Einladung04.jpg?ex=6756b3df&is=6755625f&hm=4f020a3e4d99421fc2e221188e38b754e0dba347becc72d5d7b792323a4e696a&)  
 
 
 ![](https:// cdn.discordapp.com/attachments/1192791689912393728/1319263805749989468/WFO-Einladung05.jpg?ex=676553aa&is=6764022a&hm=8ccde1030552e97ea111aae7bdfd7dbb46e4541949552b3368bfe8b01f7a2923&)  
