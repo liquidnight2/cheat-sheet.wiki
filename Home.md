@@ -1,12 +1,10 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  12. Januar 20h30  
+###  Sonntag  20. Januar 20h30  
 
 :arrow_forward:   Verfahren der Rechtsunsicherheit Teil 1
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 
@@ -18,7 +16,7 @@
 5. Natural Spiritual Law, Teil 2 ✅  
 6. Natural Spiritual Law, Teil 3 ✅  
 7. Satanismus als Ideologie ✅  
-8. Verfahren der Rechtsunsicherheit Teil 1 / 3
+8. Verfahren der Rechtsunsicherheit Teil 1 / 3 ✅  
 9. Verfahren der Rechtsunsicherheit Teil 2
 10. Verfahren der Rechtsunsicherheit Teil 3
 11. Verantwortungsverschleierungsrhetorik + Solipsismus
@@ -39,6 +37,9 @@
 
 
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
+
+
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
 
 
 
