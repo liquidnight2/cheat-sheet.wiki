@@ -2,7 +2,7 @@
 
 ###  Sonntag  20. Januar 20h30  
 
-:arrow_forward:   Verfahren der Rechtsunsicherheit Teil 1
+:arrow_forward:   Verfahren der Rechtsunsicherheit Teil 2 / 3
 
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
