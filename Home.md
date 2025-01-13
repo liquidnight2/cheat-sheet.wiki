@@ -1,6 +1,6 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  20. Januar 20h30  
+###  Sonntag  19. Januar 20h30  
 
 :arrow_forward:   Verfahren der Rechtsunsicherheit Teil 2 / 3
 
