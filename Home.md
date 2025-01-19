@@ -1,25 +1,23 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  19. Januar 20h30  
+###  Sonntag  26. Januar 20h30  
 
 :arrow_forward:   Verfahren der Rechtsunsicherheit Teil 2 / 3
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
+\u260e\ufe0f https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
 
 
 
 ## Vorträge Winter 2024-2025  
-1. Vorstellung Psychopathische Persönlichkeitsstörung  ✅
-2. Vorstellung  Narzisstische Persönlichkeitsstörung   ✅
-3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  ✅ 
-4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  ✅
-5. Natural Spiritual Law, Teil 2 ✅  
-6. Natural Spiritual Law, Teil 3 ✅  
-7. Satanismus als Ideologie ✅  
-8. Verfahren der Rechtsunsicherheit Teil 1 / 3 ✅  
+1. Vorstellung Psychopathische Persönlichkeitsstörung  \u2705
+2. Vorstellung  Narzisstische Persönlichkeitsstörung   \u2705
+3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  \u2705 
+4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  \u2705
+5. Natural Spiritual Law, Teil 2 \u2705  
+6. Natural Spiritual Law, Teil 3 \u2705  
+7. Satanismus als Ideologie \u2705  
+8. Verfahren der Rechtsunsicherheit Teil 1 / 3 \u2705  
 9. Verfahren der Rechtsunsicherheit Teil 2
 10. Verfahren der Rechtsunsicherheit Teil 3
 11. Verantwortungsverschleierungsrhetorik + Solipsismus
@@ -44,3 +42,4 @@
 
 
 
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
