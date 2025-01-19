@@ -10,14 +10,14 @@
 
 
 ## Vorträge Winter 2024-2025  
-1. Vorstellung Psychopathische Persönlichkeitsstörung  \u2705
-2. Vorstellung  Narzisstische Persönlichkeitsstörung   \u2705
-3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  \u2705 
-4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  \u2705
-5. Natural Spiritual Law, Teil 2 \u2705  
-6. Natural Spiritual Law, Teil 3 \u2705  
-7. Satanismus als Ideologie \u2705  
-8. Verfahren der Rechtsunsicherheit Teil 1 / 3 \u2705  
+1. Vorstellung Psychopathische Persönlichkeitsstörung   ✅
+2. Vorstellung  Narzisstische Persönlichkeitsstörung   ✅
+3. New-Age-Täuschungen   +  Vorstellung der Sieben freien Künste  ✅
+4. Natural Spiritual Law, Gesetze auf der Ebene der Seelen Teil 1 / 3  ✅
+5. Natural Spiritual Law, Teil 2 ✅
+6. Natural Spiritual Law, Teil 3 ✅  
+7. Satanismus als Ideologie ✅  
+8. Verfahren der Rechtsunsicherheit Teil 1 / 3 ✅  
 9. Verfahren der Rechtsunsicherheit Teil 2
 10. Verfahren der Rechtsunsicherheit Teil 3
 11. Verantwortungsverschleierungsrhetorik + Solipsismus
