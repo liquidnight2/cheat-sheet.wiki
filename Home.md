@@ -4,7 +4,7 @@
 
 :arrow_forward:   Verfahren der Rechtsunsicherheit Teil 2 / 3
 
-☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 
