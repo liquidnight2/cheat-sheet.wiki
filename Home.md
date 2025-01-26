@@ -1,13 +1,10 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  26. Januar 20h30  
+###  Sonntag  2. Februar 20h30  
 
 :arrow_forward:   Verfahren der Rechtsunsicherheit Teil 2 / 3
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
-
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 ## Vorträge Winter 2024-2025  
@@ -40,6 +37,9 @@
 
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
 
+
+
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
 
 
 
