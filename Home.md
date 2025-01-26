@@ -16,7 +16,7 @@
 6. Natural Spiritual Law, Teil 3 ✅  
 7. Satanismus als Ideologie ✅  
 8. Verfahren der Rechtsunsicherheit Teil 1 / 3 ✅  
-9. Verfahren der Rechtsunsicherheit Teil 2
+9. Verfahren der Rechtsunsicherheit Teil 2 ✅  
 10. Verfahren der Rechtsunsicherheit Teil 3
 11. Verantwortungsverschleierungsrhetorik + Solipsismus
 12. Mensch-Maschine-Vergleich Teil 1 / 3
