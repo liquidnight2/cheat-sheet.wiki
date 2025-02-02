@@ -2,11 +2,9 @@
 
 ###  Sonntag  2. Februar 20h30  
 
-:arrow_forward:   Verfahren der Rechtsunsicherheit Teil 2 / 3
+:arrow_forward:   Verantwortungsverschleierungsrhetorik + Solipsismus
 
 ☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
-
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=67a0984f&is=679f46cf&hm=987462388bbd6fd8b06bca62e2ac1453d2904bf86af8d3056e361cc0d9bb86aa&)  
 
 
 ## Vorträge Winter 2024-2025  
@@ -19,7 +17,7 @@
 7. Satanismus als Ideologie ✅  
 8. Verfahren der Rechtsunsicherheit Teil 1 / 3 ✅  
 9. Verfahren der Rechtsunsicherheit Teil 2 ✅  
-10. Verfahren der Rechtsunsicherheit Teil 3
+10. Verfahren der Rechtsunsicherheit Teil 3 ✅  
 11. Verantwortungsverschleierungsrhetorik + Solipsismus
 12. Mensch-Maschine-Vergleich Teil 1 / 3
 13. Mensch-Maschine-Vergleich Teil 2
@@ -40,6 +38,8 @@
   Der Feed gibt Änderungen dieser Wiki-Seite heraus. Die aktualisiere ich wenn ich mit dem aktuellen Thema jede Woche. 
 
 
+
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=67a0984f&is=679f46cf&hm=987462388bbd6fd8b06bca62e2ac1453d2904bf86af8d3056e361cc0d9bb86aa&)  
 
 
 
