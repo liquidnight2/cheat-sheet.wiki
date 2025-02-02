@@ -6,7 +6,7 @@
 
 ☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
-![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=677bae4f&is=677a5ccf&hm=dda76676fb47b72497b2cdcbb7843272cd9aa088bc91a876beb426bc1f6199c9&)  
+![](https://cdn.discordapp.com/attachments/1192791689912393728/1323052931158900786/WFO-Einladung06.jpg?ex=67a0984f&is=679f46cf&hm=987462388bbd6fd8b06bca62e2ac1453d2904bf86af8d3056e361cc0d9bb86aa&)  
 
 
 ## Vorträge Winter 2024-2025  
