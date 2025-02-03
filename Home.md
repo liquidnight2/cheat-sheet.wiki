@@ -1,6 +1,6 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  2. Februar 20h30  
+###  Sonntag  9. Februar 20h30  
 
 :arrow_forward:   Verantwortungsverschleierungsrhetorik + Solipsismus
 
