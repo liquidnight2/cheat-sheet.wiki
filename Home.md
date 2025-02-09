@@ -4,7 +4,7 @@
 
 :arrow_forward:   Verantwortungsverschleierungsrhetorik + Solipsismus
 
-☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 ## Vorträge Winter 2024-2025  
