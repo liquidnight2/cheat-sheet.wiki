@@ -1,10 +1,10 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  9. Februar 20h30  
+###  Sonntag  16. Februar 20h30  
 
-:arrow_forward:   Verantwortungsverschleierungsrhetorik + Solipsismus
+:arrow_forward:   Mensch-Maschine-Vergleich Teil 1 / 3
 
-☎️ https://meet.jit.si/Vortragsreihe2024WegZuFreiheit
+☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
 
 ## Vorträge Winter 2024-2025  
@@ -18,7 +18,7 @@
 8. Verfahren der Rechtsunsicherheit Teil 1 / 3 ✅  
 9. Verfahren der Rechtsunsicherheit Teil 2 ✅  
 10. Verfahren der Rechtsunsicherheit Teil 3 ✅  
-11. Verantwortungsverschleierungsrhetorik + Solipsismus
+11. Verantwortungsverschleierungsrhetorik + Solipsismus ✅  
 12. Mensch-Maschine-Vergleich Teil 1 / 3
 13. Mensch-Maschine-Vergleich Teil 2
 14. Mensch-Maschine-Vergleich Teil 3
