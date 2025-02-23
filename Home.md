@@ -1,6 +1,6 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  23. Februar 20h30  
+###  Sonntag  22. März 20h30  
 
 :arrow_forward:   Mensch-Maschine-Vergleich Teil 1 / 3
 
