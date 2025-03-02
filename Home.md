@@ -1,8 +1,8 @@
 # Vortragsreihe zum Thema Weg in die Freiheit
 
-###  Sonntag  2. März 20h30  
+###  Abwarten bis Interesse da ist
 
-:arrow_forward:   Mensch-Maschine-Vergleich Teil 1 / 3
+:arrow_forward:   
 
 ☎️ https:// meet.jit.si/Vortragsreihe2024WegZuFreiheit
 
@@ -22,9 +22,9 @@
 9. Verfahren der Rechtsunsicherheit Teil 2 ✅  
 10. Verfahren der Rechtsunsicherheit Teil 3 ✅  
 11. Verantwortungsverschleierungsrhetorik + Solipsismus ✅  
-12. Mensch-Maschine-Vergleich Teil 1 / 3
-13. Mensch-Maschine-Vergleich Teil 2
-14. Mensch-Maschine-Vergleich Teil 3
+12. Mensch-Maschine-Vergleich Teil 1 / 3  🫤  
+13. Mensch-Maschine-Vergleich Teil 2 🫤  
+14. Mensch-Maschine-Vergleich Teil 3 🫤  
 
 
 
