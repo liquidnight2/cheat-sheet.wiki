@@ -42,8 +42,8 @@ Gemäß des Gesetzes der Anziehung werden die Menschen die  in einem Leben das G
 Diejenigen Wesen die nicht aus dieser Gewaltspirale hinausgehen, werden immer weniger Verantwortung bekommen, denn sie haben die Verantwortung abgegeben. Sie führen sowohl die toxisch männliche Funktion der Aggression aus (Gewalt per Stellvertreter) als auch die toxisch weibliche Funktion des erdrückenden Umschließens von 8 Milliarden Menschen in eine einzige Gewaltgesellschaft. 
 Sie werden die Restlaufzeit als unfreie Sklaven und Funktionsobjekte auf der Erde weiter laufen. Hierfür haben die jetzigen Führer den Modus von Transhumanismus, Cyborgisierung und "Smart Cities" vorgesehen.
 
-Um das Gewaltsystem einzurichten haben die Bösen (das archetypisch Böse) das Verfahren der Verschleierung (das falsche Wissen/Licht) angewendet, um den Menschen die Funktion des Unrechtes als etwas Sinnvolles erscheinen zu lassen. Das jetzt laufende Böse Macht  führt in Bezug auf Gottes Gesetz  der Ordnungserhaltung sogar einen sinnvollen Job aus: die gewalttätige Masse der Menschen (die 99%, die spirituell Toten) sollen den langsamen Übergang in die belanglose Materie selbst begehen.
-Hierführ "muss" man die Menschen in immer engere Gefängnisse auf der Erde einsperren. Um das zu vollziehen, haben die Bösen den Menschen  die Zuordnung des Benutzens von Land  verwirrt und entlang  der beiden Ebenen (mental und physisch)  zerlegt in unterschiedliche Begriffswelten. 
+Um das Gewaltsystem einzurichten haben die Bösen (das archetypisch Böse) das Verfahren der Verschleierung (das falsche Wissen/Licht) angewendet, um den Menschen die Funktion des Unrechtes als etwas Sinnvolles erscheinen zu lassen. Wer "Staat" oder "König" veranstaltet, führt Gewalt per Stellvertreter gegen den Mitmenschen aus.   Und er stellt sich selbst unter diese Gewalt, das bedeutet spirituellen Selbstmord. Die Masse der Menschen, die sich spirituell tot verhält muss nach Gottes Gesetz stückweise dem Gefängnis und der ewigen Hölle zugeführt werden. 
+Hierfür "muss" man die Menschen in immer engere Gefängnisse auf der Erde einsperren. Um das zu vollziehen, haben die Bösen den Menschen  die Zuordnung des Benutzens von Land  verwirrt und entlang  der beiden Ebenen (mental und physisch)  zerlegt in unterschiedliche Begriffswelten. 
 Auf der oberen (mentalen) Ebene sagen sie dazu "Eigentum" und "eignen", auf der unteren Ebene (Aktion, Materie, Verteidigung, Körper) sagen sie dazu "besitzen". Deren Kunst war es nun, diese Begriffe so konträr einzusetzen dass die Menschen glauben  "sie hätten" ein Stück Land,  sie aber tatsächlich kein Land haben (im Sinne von Besitzen).
 
 Diese Trennung der oberen mentalen Ebene (Wille, Titel, Anspruch) von der unteren Ebene (Besitzen und Verteidigen) nutzen die Bösen nun für zwei Funktionen:
@@ -54,17 +54,14 @@ Diese Funktion wird bewerkstelligt durch eine Stellvertreter-Mechanik:
 1. Herbeiführen einer Äquivalenz von Landstück zu Geldmenge (Preis auf Land, Geld als Äquivalent zu Landfläche)
 2. Konzentration des Geldes bei extrem wenigen Menschen, die darüber hinaus noch eher psychopathische Eigenschaften haben. Daraus resultiert dass die Masse der Menschen sich selbst und gegenseitig ALLES Land wegnimmt und sich so weiterhin immer mehr versklavt. 
 
+Die Machtausbreitung über die Erde sieht im Altsystem so aus, dass es ein einziges legales System gibt, dessen gewalttätige Anhänger diese Funktionen über die gesamte Erde ausbreiten.
 
 
 ## Der Übergang
 
-Die wenigen Menschen die nun herausgehen, müssen die heilige männliche Funktion Selbstverteidigung und die heilige weibliche Funktion der Nichtaggression benutzen und beide wieder kombinieren.
+Die wenigen Menschen die nun herausgehen, müssen die heilige männliche Funktion Selbstverteidigung und die heilige weibliche Funktion der Nichtaggression benutzen und beide wieder kombinieren. Die heilige weibliche Funktion bedeutet dass wir diese Funktion Gewalt-per-Stellvertreter (Sprechen von "König", "Staat") nicht mehr vorstellen, sondern sie von uns weisen. Wir sprechen Macht nur noch über eine kleine beschränkte Fläche auf der Erde, die  wir bei null Quadratmetern anfangen und zum Zwecke des Lebens in einem Modus der Bescheidenheit erweitern.
 
-Die heilige weibliche Funktion bedeutet dass wir diese Funktion Gewalt-per-Stellvertreter (Sprechen von "König", "Staat") nicht mehr vorstellen, sondern sie von uns weisen. Wir sprechen Macht nur noch über eine kleine beschränkte Fläche auf der Erde, die  wir bei null Quadratmetern anfangen und zum Zwecke des Lebens in einem Modus der Bescheidenheit erweitern.
-
-Dadurch dass wir die heilige weibliche Funktion einhalten, haben wir das gottgegebene natürliche Recht auf Selbstverteidigung wieder und dürfen das auch anwenden.
-
-Wir lösen die Psychose auf, die die Menschen erzeugt haben durch das Sprechen des Gewaltsystems ("König", "Staat", Landraub) während sie die Funktion von systematischer Gewalt und einem Weltkrieg nach dem anderen weggelassen haben. Wir sprechen Verben wieder in aktiver Form und bezeichnen die menschlichen Akteure wieder die einen Willen voranbringen.
+Dadurch dass wir die heilige weibliche Funktion einhalten, haben wir das gottgegebene natürliche Recht auf Selbstverteidigung wieder und dürfen das auch anwenden. Wir lösen die Psychose auf, die die Menschen erzeugt haben durch das Sprechen des Gewaltsystems ("König", "Staat", Landraub) während sie die Funktion von systematischer Gewalt und einem Weltkrieg nach dem anderen weggelassen haben. Wir sprechen Verben wieder in aktiver Form und bezeichnen die menschlichen Akteure wieder die einen Willen voranbringen.
 
 Wir dürfen uns weder unter die Sprecher des Gewaltsystems unterwerfen, noch dürfen wir die Gewaltfunktion Landraub aufrufen. Wir kommunizieren dass diese legalen Fiktionen "Person" "Papst" "König" nie existierten, sondern dass die Gläubigen hieran eine mentale Schwäche ausdrückten.  Des weiteren kommunizieren wir dass wir die Landraubfunktion "Königreich", "Staat", Kapitalismus und Gier-auf-Land (Markt-auf-Land) nicht mehr ausführen.
 
@@ -73,7 +70,6 @@ Daraus erwächst das Verständnis dass ALLE Landtitel unter "Staat" kriminelle I
 Da die Grundfunktion im System "König" oder "Staat" auf unmoralischer initiativer Gewalt beruht, erkennen wir die Situation dass für die neuen heiligen Menschen keine einzige Information aus dem Altsystem bzw. aus der sozialen Welt des Altsystems mehr sinnvoll ist.   Auf der weiblichen Ebene zeigt sich das bei der äußeren Emotion, die in der Gewaltzone nur noch auf unstetigem und neurotischen Gewohnheiten besteht. Diese Fehlfunktionen laufen noch ab solange die Gesellschaft den Modus der toxischen Inklusion weiter betreibt.
 Auf der männlichen Seite erkennen wir: wer entweder für "Staat" oder für Gier-auf-Land spricht, spricht kriminell gegen den Zuhörer. Der Zuhörer sollte das erkennen und den Sprecher abweisen.
 
-Die Machtausbreitung über die Erde sieht im Altsystem so aus, dass es ein einziges legales System gibt, dessen gewalttätige Anhänger diese Funktionen über die gesamte Erde ausbreiten.
 
 ## Der Neu-Zustand
 
