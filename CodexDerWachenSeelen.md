@@ -20,10 +20,10 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 13. Macht: rechtmäßige Aktion um eingehende Gewalttäter abzuwehren. Inklusive Waffeneinsatz.
 14. "Person" : legale Fiktion die benutzt wird um Gewalthierarchie abzubilden.
 15. "Papst", "Präsident", "Polizist", "König" : Attribute für Person, die benutzt werden um Gewalthierarchie zu kommunizieren.
-16. Besitzen : Verb, Über eine Sache Macht ausüben, Verantwortung für die Erhaltung übernehmen, Fähigkeit andere von der Benutzung der Sache auszuschließen.
+16. Besitzen, Verb: Über eine Sache Macht herrschen, Verantwortung für die Erhaltung übernehmen, Fähigkeit andere von der Benutzung der Sache auszuschließen.
 17. Natur : aus der alten ägyptischen Tradition kommende Bedeutung von Tieren Pflanzen und die ganze belebte Umgebung  inklusive der ordnungserzeugenden Funktion (Seele). 
 18. Erlösung : Übergang vom Zustand der Versklavung zum Zustand der Freiheit. Wird manchmal auch als Heiliger Gral beschrieben.
-19. Besitzen Verb : über eine Sache herrschen, verantwortlich damit umgehen, andere hindern können diese Sache zu benutzen 
+
 
 ## Relationen
 1. Gesetz der Anziehung:  Die Energie die  ein beseeltes Wesen aussendet, ist die Energie die zu ihm zurückkommt. 
