@@ -70,7 +70,7 @@ Wir dürfen uns weder unter die Sprecher des Gewaltsystems unterwerfen, noch dü
 
 Daraus erwächst das Verständnis dass ALLE Landtitel unter "Staat" kriminelle Instrumente sind, egal ob sie nun "Bundesland" "Europa" "Landkreis" "Stadt" "Straße" oder  "Grundstück" heißen mögen. Die Gesamtheit dieser Instrumente ist eine Wirkung des Landraubes gegenüber jedem neu inkarnierenden Menschen auf der Erde.
 
-Da die Grundfunktion im System "König" oder "Staat" auf unmoralischer initiativer Gewalt beruht, erkennen wir die Situation dass für die neuen heiligen Menschen keine einzige Information aus dem Altsystem bzw. aus der sozialen Welt des Altsystems mehr sinnvoll ist.   Auf der weiblichen Ebene zeigt sich das bei der äußeren Emotion, die in der Gewaltzone nur noch auf unstetigem und neurotischen Gewohnheiten besteht.
+Da die Grundfunktion im System "König" oder "Staat" auf unmoralischer initiativer Gewalt beruht, erkennen wir die Situation dass für die neuen heiligen Menschen keine einzige Information aus dem Altsystem bzw. aus der sozialen Welt des Altsystems mehr sinnvoll ist.   Auf der weiblichen Ebene zeigt sich das bei der äußeren Emotion, die in der Gewaltzone nur noch auf unstetigem und neurotischen Gewohnheiten besteht. Diese Fehlfunktionen laufen noch ab solange die Gesellschaft den Modus der toxischen Inklusion weiter betreibt.
 Auf der männlichen Seite erkennen wir: wer entweder für "Staat" oder für Gier-auf-Land spricht, spricht kriminell gegen den Zuhörer. Der Zuhörer sollte das erkennen und den Sprecher abweisen.
 
 Die Machtausbreitung über die Erde sieht im Altsystem so aus, dass es ein einziges legales System gibt, dessen gewalttätige Anhänger diese Funktionen über die gesamte Erde ausbreiten.
