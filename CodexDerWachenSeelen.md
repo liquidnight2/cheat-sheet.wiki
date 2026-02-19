@@ -22,11 +22,11 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 16. Besitzen : Verb, Über eine Sache Macht ausüben, Verantwortung für die Erhaltung übernehmen, Fähigkeit andere von der Benutzung der Sache auszuschließen.
 17. Natur : aus der alten ägyptischen Tradition kommende Bedeutung von Tieren Pflanzen und die ganze belebte Umgebung  inklusive der ordnungserzeugenden Funktion (Seele). 
 18. Erlösung: Übergang vom Zustand der Versklavung zum Zustand der Freiheit. Wird manchmal auch als Heiliger Gral beschrieben.
-
+19. der Souverän : Hauptwort "super regnum" - ein Mensch der nicht unter der Herrschaft eines Anderen steht.
 
 ## Relationen
 2. Gesetz der Anziehung:  Die Energie die  ein beseeltes Wesen aussendet, ist die Energie die zu ihm zurückkommt. 
-3. Souverän : "super regnum" - ein Mensch der nicht unter der Herrschaft eines Anderen steht.
+
 4. Gruppenvergewaltigung: Auch wenn sich eine Gruppe (von Landräubern) zusammentut, ist der gemeinschaftlich begangene Landraub  per Definition kein Recht. Diese Aktion (Land besitzen um es allen anderen wegzunehmen) bleibt ein Verbrechen.
 
 ##  Der Alt-Zustand
