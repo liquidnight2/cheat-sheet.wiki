@@ -85,7 +85,7 @@ Als Werkzeug hierfür benutzen wir die Verfassung der Gemeinde, in der wir die F
 
 Auf der neuen heiligen Fläche verbieten wir das Fürsprechen für die Landraubfunktion ("Königreich" "Staat") als auch für die Funktion der Gier-Auf-Land.  Wir haben verstanden dass diese Funktionen in das Reich der Gewalttäter gehört (die Zombie-Zone der spirituell Toten).
 
-Die Akteure des Gewaltsystems ("Staat") stehen per Gottes Gesetz unter den spirituell lebendigen Menschen der neuen Gemeinde. Diese spirituell toten Akteure werden nur noch aus zwei Klassen bestehen: Opfern der Psychopathen (jeder der sich in die untere Position des Steuerzahlers begibt),   und  Psychopathen (diejenigen die in der Gewaltpyramide aufsteigen und die man ehrlicherweise als nicht-menschliche Zweibeiner bezeichnen sollte). Beide Klassen bewegen sich  hin zu toter Materie  welche in  'smart cities' die den Rest der Funktion mit massig sinnloser Kommunikation und Tyrannei-Durch-Komplexität abfeiern darf.
+Die Akteure des Gewaltsystems ("Staat") stehen per Gottes Gesetz unter den spirituell lebendigen Menschen der neuen Gemeinde. Diese spirituell toten Akteure werden nur noch aus zwei Klassen bestehen: Opfern der Psychopathen (jeder der sich in die untere Position des Steuerzahlers begibt),   und  Psychopathen (diejenigen die in der Gewaltpyramide aufsteigen und die man ehrlicherweise als nicht-menschliche Zweibeiner bezeichnen sollte). Beide Klassen bewegen sich  hin zu toter Materie  welche in  'smart cities' die den Rest der Zeit mit massig sinnloser Kommunikation und Tyrannei-Durch-Komplexität abfeiern darf.
 
 
 ## Verweise
