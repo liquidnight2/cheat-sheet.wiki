@@ -11,9 +11,9 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 4. Seele : Die Entität die sich fragt was sie hier auf der Erde soll; der Gottesfunken; das was inkarniert, exkarniert, und reinkarniert. Das was Gottes Gesetzen unterworfen ist und auch die Essenz dessen was Leben überhaupt ist und was das Leben von toter Materie unterscheidet.
 5. Schaden: Töten, Verletzen, in den unmittelbaren Lebensraum eindringen, Stehlen, Rauben,  Versklaven, Landraub, Erpressung.
 6. **Recht** : Wille zu einer Aktion die keinem anderen beseelten Wesen schadet. Umgangssprachlich: Wille zu einer Aktion die keinem anderen Menschen schadet.
-7. Versklavung:  Ein oder mehrere Menschen befehlen diesen einen Menschen.
+7. Legal : entsprechend der Willensbekundung einiger anderer Menschen. Legal im Falle unter "Staat": entsprechend der Willeunsbekundung von Psychopathen und damit ausgerichtet um allen Menschen systematisch zu schaden; demnach unrecht. Legal im Falle einer freien Gemeinde: entsprechend der Willensbekundung der Menschen dieser Gemeinde; demnach wahrscheinlich rechtmäßig.
 8. Freiheit: Kein anderer Mensch befiehlt diesen einen Menschen.
-9. Erde : Planet mit begrenzter Fläche
+9. Versklavung:  Ein oder mehrere Menschen befehlen diesen einen Menschen.
 10. der Souverän : Hauptwort "super regnum" - ein Mensch der nicht unter der Herrschaft eines Anderen steht.
 11. Welt : die Erfahrung (Eindrücke und Ansicht) eines Menschen, also das was um ihn herum ist, eingeschlossen die sozialen Konstruktionen.
 12. Gewalt : initiatives unmoralisches Initiieren von Aktion gegen einen Menschen um ihm zu schaden.
@@ -23,6 +23,7 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 16. Besitzen, Verb: Über eine Sache Macht herrschen, Verantwortung für die Erhaltung übernehmen, Fähigkeit andere von der Benutzung der Sache auszuschließen.
 17. Natur : aus der alten ägyptischen Tradition kommende Bedeutung von Tieren Pflanzen und die ganze belebte Umgebung  inklusive der ordnungserzeugenden Funktion (Seele). 
 18. Erlösung : Übergang vom Zustand der Versklavung zum Zustand der Freiheit. Wird manchmal auch als Heiliger Gral beschrieben.
+19. Erde : Planet mit begrenzter Fläche
 
 
 ## Relationen
