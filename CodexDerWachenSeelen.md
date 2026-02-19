@@ -26,7 +26,8 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 
 ## Relationen
 1. Gesetz der Anziehung:  Die Energie die  ein beseeltes Wesen aussendet, ist die Energie die zu ihm zurückkommt. 
-2. Gruppenkriminalität: Auch wenn sich eine Gruppe (von Landräubern) zusammentut, ist der gemeinschaftlich begangene Landraub  per Definition kein Recht. Die Aktion - Land besitzen um es allen anderen wegzunehmen - schadet allen anderen Menschen. Dadurch ist diese Aktion dieser Gruppe Unrecht bzw. kriminell.
+2. Jede Seele die auf die Erde inkarniert (jeder Mensch) hat das inhärente gottgegebene Recht alles für sein Leben notwendige zu tun, und auch das Leben seiner Nachfahren zu ermöglichen und zu schützen. Insbesondere das Besitzen eines Stück Land gehört mit zu diesem Recht, implizierend dass dieses Stück klein ist und er damit nicht anderen Menschen schadet. 
+3. Gruppenkriminalität: Auch wenn sich eine Gruppe (von Landräubern) zusammentut, ist der gemeinschaftlich begangene Landraub  per Definition kein Recht. Die Aktion - Land besitzen um es allen anderen wegzunehmen - schadet allen anderen Menschen. Dadurch ist diese Aktion dieser Gruppe Unrecht bzw. kriminell.
 
 
 ##  Der Alt-Zustand
