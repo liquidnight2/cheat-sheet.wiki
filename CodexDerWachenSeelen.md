@@ -24,6 +24,8 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 17. Natur : aus der alten ägyptischen Tradition kommende Bedeutung von Tieren Pflanzen und die ganze belebte Umgebung  inklusive der ordnungserzeugenden Funktion (Seele). 
 18. Erlösung : Übergang vom Zustand der Versklavung zum Zustand der Freiheit. Wird manchmal auch als Heiliger Gral beschrieben.
 19. Erde : Planet mit begrenzter Fläche
+20. gelten, Verb : Hinweis auf legale Fiktion; Verschleierung der Verantwortung; Eine Funktion wird als entsprechend der Willensbekundung bestimmter Menschen bezeichnet.
+
 
 
 ## Relationen
