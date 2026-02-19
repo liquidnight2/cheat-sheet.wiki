@@ -9,11 +9,12 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 2. Körper : funktionale fortpflanzungsfähige Materie mit Fleisch und Blut.
 3. Geist : Funktionen des Gehirns, analog zu Software. Beinhaltet Sprache, Karte, Verfahren, Ego, Persönlichkeit ("Persona").
 4. Seele : Die Entität die sich fragt was sie hier auf der Erde soll; der Gottesfunken; das was inkarniert, exkarniert, und reinkarniert. Das was Gottes Gesetzen unterworfen ist und auch die Essenz dessen was Leben überhaupt ist und was das Leben von toter Materie unterscheidet.
-6. Schaden: Töten, Verletzen, in den unmittelbaren Lebensraum eindringen, Stehlen, Rauben,  Versklaven, Landraub, Erpressung.
-7. **Recht** : Wille zu einer Aktion die keinem anderen beseelten Wesen schadet. Umgangssprachlich: Wille zu einer Aktion die keinem anderen Menschen schadet.
-8. Versklavung:  Ein oder mehrere Menschen befehlen diesen einen Menschen.
-9. Freiheit: Kein anderer Mensch befiehlt diesen einen Menschen.
-10. Erde : Planet mit begrenzter Fläche
+5. Schaden: Töten, Verletzen, in den unmittelbaren Lebensraum eindringen, Stehlen, Rauben,  Versklaven, Landraub, Erpressung.
+6. **Recht** : Wille zu einer Aktion die keinem anderen beseelten Wesen schadet. Umgangssprachlich: Wille zu einer Aktion die keinem anderen Menschen schadet.
+7. Versklavung:  Ein oder mehrere Menschen befehlen diesen einen Menschen.
+8. Freiheit: Kein anderer Mensch befiehlt diesen einen Menschen.
+9. Erde : Planet mit begrenzter Fläche
+10. der Souverän : Hauptwort "super regnum" - ein Mensch der nicht unter der Herrschaft eines Anderen steht.
 11. Welt : die Erfahrung (Eindrücke und Ansicht) eines Menschen, also das was um ihn herum ist, eingeschlossen die sozialen Konstruktionen.
 12. Gewalt : initiatives unmoralisches Initiieren von Aktion gegen einen Menschen um ihm zu schaden.
 13. Macht: rechtmäßige Aktion um eingehende Gewalttäter abzuwehren. Inklusive Waffeneinsatz.
@@ -22,12 +23,11 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 16. Besitzen : Verb, Über eine Sache Macht ausüben, Verantwortung für die Erhaltung übernehmen, Fähigkeit andere von der Benutzung der Sache auszuschließen.
 17. Natur : aus der alten ägyptischen Tradition kommende Bedeutung von Tieren Pflanzen und die ganze belebte Umgebung  inklusive der ordnungserzeugenden Funktion (Seele). 
 18. Erlösung: Übergang vom Zustand der Versklavung zum Zustand der Freiheit. Wird manchmal auch als Heiliger Gral beschrieben.
-19. der Souverän : Hauptwort "super regnum" - ein Mensch der nicht unter der Herrschaft eines Anderen steht.
 
 ## Relationen
-2. Gesetz der Anziehung:  Die Energie die  ein beseeltes Wesen aussendet, ist die Energie die zu ihm zurückkommt. 
+1. Gesetz der Anziehung:  Die Energie die  ein beseeltes Wesen aussendet, ist die Energie die zu ihm zurückkommt. 
+2. Gruppenkriminalität: Auch wenn sich eine Gruppe (von Landräubern) zusammentut, ist der gemeinschaftlich begangene Landraub  per Definition kein Recht. Die Aktion - Land besitzen um es allen anderen wegzunehmen - schadet allen anderen Menschen. Dadurch ist diese Aktion dieser Gruppe Unrecht bzw. kriminell.
 
-4. Gruppenvergewaltigung: Auch wenn sich eine Gruppe (von Landräubern) zusammentut, ist der gemeinschaftlich begangene Landraub  per Definition kein Recht. Diese Aktion (Land besitzen um es allen anderen wegzunehmen) bleibt ein Verbrechen.
 
 ##  Der Alt-Zustand
 Der jetzige Zustand in der menschlichen Gesellschaft ist einer der Versklavung. Der einzelne Mensch, die 99,99%, besitzt kein eigenes Land. Da der Einzelne kein Land besitzt, muss er die Lebenszeit auf dem Land eines anderen verbringen und muss sich daraufhin unter die Diktion (Regeln) dieser Anderen begeben.
