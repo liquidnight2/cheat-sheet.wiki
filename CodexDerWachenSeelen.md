@@ -22,11 +22,12 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 15. "Papst", "Präsident", "Polizist", "König" : Attribute für Person, die benutzt werden um Gewalthierarchie zu kommunizieren.
 16. Besitzen : Verb, Über eine Sache Macht ausüben, Verantwortung für die Erhaltung übernehmen, Fähigkeit andere von der Benutzung der Sache auszuschließen.
 17. Natur : aus der alten ägyptischen Tradition kommende Bedeutung von Tieren Pflanzen und die ganze belebte Umgebung  inklusive der ordnungserzeugenden Funktion (Seele). 
-18. Erlösung: Übergang vom Zustand der Versklavung zum Zustand der Freiheit. Wird manchmal auch als Heiliger Gral beschrieben.
+18. Erlösung : Übergang vom Zustand der Versklavung zum Zustand der Freiheit. Wird manchmal auch als Heiliger Gral beschrieben.
+19. Besitzen Verb : über eine Sache herrschen, verantwortlich damit umgehen, andere hindern können diese Sache zu benutzen 
 
 ## Relationen
 1. Gesetz der Anziehung:  Die Energie die  ein beseeltes Wesen aussendet, ist die Energie die zu ihm zurückkommt. 
-2. Jede Seele die auf die Erde inkarniert (jeder Mensch) hat das inhärente gottgegebene Recht alles für sein Leben notwendige zu tun, und auch das Leben seiner Nachfahren zu ermöglichen und zu schützen. Insbesondere das Besitzen eines Stück Land gehört mit zu diesem Recht, implizierend dass dieses Stück klein ist und er damit nicht anderen Menschen schadet. 
+2. Jede Seele die auf die Erde inkarniert (jeder Mensch) hat das inhärente gottgegebene Recht alles für sein Leben notwendige zu tun, und auch das Leben seiner Nachfahren zu ermöglichen und zu schützen. Das Besitzen eines Stückes Land gehört mit zu diesem Recht, implizierend dass dieses Stück klein ist und er damit nicht anderen Menschen schadet. 
 3. Gruppenkriminalität: Auch wenn sich eine Gruppe (von Landräubern) zusammentut, ist der gemeinschaftlich begangene Landraub  per Definition kein Recht. Die Aktion - Land besitzen um es allen anderen wegzunehmen - schadet allen anderen Menschen. Dadurch ist diese Aktion dieser Gruppe Unrecht bzw. kriminell.
 
 
