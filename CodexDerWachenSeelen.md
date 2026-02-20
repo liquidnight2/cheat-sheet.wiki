@@ -52,10 +52,10 @@ Diese Trennung der oberen mentalen Ebene (Wille, Titel, Anspruch) von der untere
 2. die Land-Habenden dazu zu instrumentieren, allen Nicht-Land-Habenden systematisch immer mehr Land wegzunehmen.
 
 Diese Funktion wird bewerkstelligt durch eine Stellvertreter-Mechanik: 
-1. Herbeiführen einer Äquivalenz von Landstück zu Geldmenge (Preis auf Land, Geld als Äquivalent zu Landfläche)
-2. Konzentration des Geldes bei extrem wenigen Menschen, die darüber hinaus noch eher psychopathische Eigenschaften haben. Daraus resultiert dass die Masse der Menschen sich selbst und gegenseitig ALLES Land wegnimmt und sich so weiterhin immer mehr versklavt. 
+1. Herbeiführen einer Äquivalenz von Landstück zu Geldmenge:  Preis auf Land, Geld als Äquivalent zu Landfläche.
+2. Konzentration des Geldes bei extrem wenigen Menschen, die außerdem eher psychopathische Eigenschaften haben. Daraus resultiert dass die Masse der Menschen sich selbst und gegenseitig ALLES Land wegnimmt und sich immer mehr versklavt. 
 
-Die Machtausbreitung über die Erde sieht im Altsystem so aus, dass es ein einziges legales System gibt, dessen gewalttätige Anhänger diese Funktionen über die gesamte Erde ausbreiten.
+Die Machtausbreitung über die Erde sieht im Altsystem so aus, dass es ein einziges legales System gibt, dessen gewalttätige Anhänger diese Landraub-Funktion über die gesamte Erde ausbreiten.
 
 
 ## Der Übergang
