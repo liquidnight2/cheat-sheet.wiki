@@ -35,7 +35,7 @@ Dieses Dokument beschreibt wie  Menschen friedliche Gemeinschaften zusammenstell
 
 
 ##  Der Alt-Zustand
-Der jetzige Zustand in der menschlichen Gesellschaft ist einer der Versklavung. Der einzelne Mensch, die 99,99%, besitzt kein eigenes Land. Da der Einzelne kein Land besitzt, muss er die Lebenszeit auf dem Land eines anderen verbringen und muss sich daraufhin unter die Diktion (Regeln) dieser Anderen begeben.
+Der jetzige Zustand in der menschlichen Gesellschaft ist einer der Versklavung. Der einzelne Mensch besitzt kein eigenes Land, nur ein kleiner werdender Teil hat ein Nutzunsprivileg unter "Staat". Da der Einzelne kein Land besitzt, muss er die Lebenszeit auf dem Land eines anderen verbringen und muss sich daraufhin unter die Diktion (Regeln) dieser Anderen begeben.
 
 Diesen Zustand haben die Menschen leider herbeigeführt durch das Veranstalten von "König" und "Königreich". Das Kommunizieren von Königreich bedeutet Landraub gegenüber allen anderen Menschen und ist ein Sprechen der Versklavung. Wer das spricht, versklavt sich selbst und seine Mitmenschen. Da König nicht isoliert erscheint, wird es neben dran weitere Gruppen geben die auch die Gewaltkonstellation "König" einrichten. Da jeder König-Spieler mehr oder weniger auf dem Spektrum  der narzisstischen oder psychopathischen Persönlichkeitsstörung liegt, wird er seine Landfläche systematisch ausdehnen wollen. Es es  wird auf der Erde keinen freien Platz mehr geben.  Diese Funktion des systematisierten Landraubes ist Unrecht gegenüber allen Menschen und gegenüber jedem einzelnen Menschen.
 
